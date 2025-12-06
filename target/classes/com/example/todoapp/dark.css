@@ -1,0 +1,49 @@
+/* Dark theme – premium palette */
+.root {
+    -fx-base: #2b2b2b;
+    -fx-background: #1e1e1e;
+    -fx-control-inner-background: #1e1e1e;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* List view cells */
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8 12 8 12;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Hover effect */
+.list-cell:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #3a3f44;
+    -fx-text-fill: #e0e0e0;
+    -fx-background-radius: 6;
+    -fx-padding: 6 12 6 12;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #4b5259;
+}
+
+/* Text fields and areas */
+.text-field,
+.text-area {
+    -fx-background-color: #333333;
+    -fx-text-fill: #e0e0e0;
+    -fx-prompt-text-fill: #888888;
+}
+
+/* Dialogs */
+.dialog-pane {
+    -fx-background-color: #2b2b2b;
+}
+
+.dialog-pane>.content.label {
+    -fx-text-fill: #e0e0e0;
+}

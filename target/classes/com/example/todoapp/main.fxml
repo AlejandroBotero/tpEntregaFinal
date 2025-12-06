@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.collections.FXCollections?>
+<?import java.lang.String?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.todoapp.controller.MainController">
+    <top>
+        <ToolBar>
+            <Button text="Add Task" onAction="#handleAddTask"/>
+            <Button text="Edit Task" onAction="#handleEditTask"/>
+            <Button text="Delete Task" onAction="#handleDeleteTask"/>
+            <Separator/>
+            <Label text="Theme:"/>
+            <ChoiceBox fx:id="themeChoiceBox" onAction="#handleThemeChange">
+                <items>
+                    <FXCollections fx:factory="observableArrayList">
+                        <String fx:value="Light"/>
+                        <String fx:value="Dark"/>
+                    </FXCollections>
+                </items>
+            </ChoiceBox>
+        </ToolBar>
+    </top>
+    <center>
+        <VBox spacing="5">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <TextField fx:id="searchField" promptText="Search..." onKeyReleased="#handleSearch"/>
+            <ListView fx:id="taskListView" prefHeight="400" />
+        </VBox>
+    </center>
+</BorderPane>

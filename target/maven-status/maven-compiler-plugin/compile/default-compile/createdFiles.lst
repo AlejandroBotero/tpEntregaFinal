@@ -1,0 +1,9 @@
+com\example\todoapp\controller\MainController.class
+com\example\todoapp\model\Status.class
+com\example\todoapp\model\Priority.class
+com\example\todoapp\data\SqliteTaskRepository.class
+com\example\todoapp\domain\TaskRepository.class
+com\example\todoapp\model\Task.class
+com\example\todoapp\controller\MainController$1.class
+com\example\todoapp\Main.class
+com\example\todoapp\data\Database.class
